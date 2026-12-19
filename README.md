@@ -1,4 +1,4 @@
-# RAP TWIN DIGITAL TWIN FABRIC SIMULATOR
+# RAP TWIN DIGITAL TWIN FABRIC SIMULATOR for DISTRIBUTED COMPUTING NETWORKS 
 
 A self-contained digital-twin and planning sandbox for experimenting with job placement, scheduling policies, failure scenarios, and performance analytics. The repository bundles a Flask API, console planner, browser dashboard, Monte-Carlo tooling, chaos engine, and optional Docker launcher so you can drive closed-loop simulations end-to-end on a laptop or workstation.
 
